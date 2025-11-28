@@ -1,0 +1,19 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "AI Chat";
+}
+
+<div class="container mx-auto p-4 md:p-8 bg-white rounded-xl shadow-lg w-full max-w-2xl">
+    <h1 class="text-3xl font-bold text-center text-gray-800 mb-6">AI Chat</h1>
+
+    <div class="container-fluid">
+        <div id="response-text">@ViewData["Response"]</div>
+    </div>
+
+    <form action="/Chat" method="post" class="flex flex-col md:flex-row gap-4">
+        <textarea name="prompt" rows="3" class="flex-grow p-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-shadow resize-none" placeholder="Enter your prompt..."></textarea>
+        <button type="submit" class="bg-blue-600 text-white font-semibold py-4 px-6 rounded-lg shadow-md hover:bg-blue-700 transition-colors">Submit</button>
+    </form>
+</div>
